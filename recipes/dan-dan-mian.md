@@ -9,7 +9,7 @@ source:
 
 # Dan Dan Mian (Sichuan Dan Dan Noodles)
 
-A tangy sauce with plenty of vinegar, under crisp pork seasoned with garlic, ginger and soy. Blanched greens are optional.
+A generous, nutty, chilli-heavy sauce with a vinegar edge, under crisp pork seasoned with garlic, ginger and soy. Blanched greens are optional.
 
 ## Ingredients
 
@@ -27,13 +27,13 @@ A tangy sauce with plenty of vinegar, under crisp pork seasoned with garlic, gin
 
 ### Sauce
 
-- 2 Tbsp (30 mL) Chinese sesame paste (zhīma jiàng)
-- 2 Tbsp (30 mL) light soy sauce
-- 4 Tbsp (60 mL) Sichuan chilli oil
-- 2 Tbsp (30 mL) Chinkiang black vinegar
-- 1 tsp (5 mL) ground Sichuan peppercorns
-- 1 tsp (5 mL) sugar
-- 2 small garlic cloves, finely grated
+- 4 Tbsp (60 mL) Chinese sesame paste (zhīma jiàng)
+- 4 Tbsp (60 mL) light soy sauce
+- 8 Tbsp (120 mL) Sichuan chilli oil
+- 3½ Tbsp (50 mL) Chinkiang black vinegar
+- 2 tsp (10 mL) ground Sichuan peppercorns
+- 2 tsp (10 mL) sugar
+- 4 small garlic cloves, finely grated
 
 ### Noodles
 
@@ -59,4 +59,5 @@ A tangy sauce with plenty of vinegar, under crisp pork seasoned with garlic, gin
 ## Notes
 
 - Your original amounts, doubled. The noodles are 550 g, the midpoint of the doubled 500–600 g range, and the noodle water is 5 Tbsp, the midpoint of 4–6 Tbsp. The greens are the only addition; leave them out to keep the recipe exactly as you had it.
+- **Sauce, revised after the first cook:** everything in the sauce is doubled except the vinegar, which went from 2 Tbsp to 3½ Tbsp (not 4) so it's a touch less sharp. If it's still too tangy, try 3 Tbsp.
 - The soy sauce and sugar each appear twice, once for the pork and once for the sauce, so buy enough for both.
